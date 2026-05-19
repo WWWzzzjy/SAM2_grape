@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# IDE / OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Project data and generated artifacts
+data/
+outputs/
+checkpoints/
+
+# Keep optional empty directory placeholders if added later
+!data/.gitkeep
+!outputs/.gitkeep
+!checkpoints/.gitkeep
+
+# Large model / array / image artifacts that may appear outside the folders above
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.dat
+*.hdr
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.tif
+*.tiff
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
